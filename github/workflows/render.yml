@@ -1,0 +1,76 @@
+name: Render
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview = pembuka 7 detik, full = video penuh"
+        type: choice
+        options: [preview, full]
+        default: preview
+
+jobs:
+  preview:
+    if: ${{ inputs.mode == 'preview' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: node render.mjs --from=0 --to=210 --tag=preview
+      - run: PREVIEW_SECONDS=7 bash finish.sh pembuka-preview.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pembuka-preview
+          path: out/pembuka-preview.mp4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "preview-${{ github.run_number }}" out/pembuka-preview.mp4 --title "Preview #${{ github.run_number }}" --notes "Pembuka 7 detik"
+
+  shard:
+    if: ${{ inputs.mode == 'full' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: node render.mjs --shard=${{ matrix.shard }} --shards=6
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.shard }}
+          path: out/seg_*.mp4
+
+  finish:
+    needs: shard
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+          path: out
+      - run: which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: bash finish.sh final.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: out/final.mp4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "render-${{ github.run_number }}" out/final.mp4 --title "Render #${{ github.run_number }}" --notes "Bakso Tidak Cepat Dingin"
