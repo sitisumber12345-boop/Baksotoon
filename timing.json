@@ -1,0 +1,569 @@
+{
+ "duration": 83.566,
+ "fps": 30,
+ "totalFrames": 2507,
+ "beats": [
+  {
+   "id": "B1",
+   "tag": "curious, engaging hook",
+   "start": 0.0,
+   "end": 7.22,
+   "startFrame": 0,
+   "endFrame": 217
+  },
+  {
+   "id": "B2",
+   "tag": "amused, teasing",
+   "start": 7.6,
+   "end": 24.87,
+   "startFrame": 228,
+   "endFrame": 746
+  },
+  {
+   "id": "B3",
+   "tag": "focused, explaining",
+   "start": 25.24,
+   "end": 50.16,
+   "startFrame": 757,
+   "endFrame": 1505
+  },
+  {
+   "id": "B4",
+   "tag": "surprised, impressed",
+   "start": 50.59,
+   "end": 63.21,
+   "startFrame": 1518,
+   "endFrame": 1896
+  },
+  {
+   "id": "B5",
+   "tag": "warm, upbeat wrap",
+   "start": 63.53,
+   "end": 83.31,
+   "startFrame": 1906,
+   "endFrame": 2499
+  }
+ ],
+ "phrases": [
+  {
+   "i": 0,
+   "beat": "B1",
+   "text": "Dua mangkuk bakso.",
+   "start": 0.0,
+   "end": 1.45,
+   "startFrame": 0,
+   "endFrame": 44,
+   "pause_anchored": false
+  },
+  {
+   "i": 1,
+   "beat": "B1",
+   "text": "Lima belas menit kemudian,",
+   "start": 1.85,
+   "end": 3.07,
+   "startFrame": 56,
+   "endFrame": 92,
+   "pause_anchored": true
+  },
+  {
+   "i": 2,
+   "beat": "B1",
+   "text": "yang satu masih mengepul,",
+   "start": 3.29,
+   "end": 4.68,
+   "startFrame": 99,
+   "endFrame": 140,
+   "pause_anchored": true
+  },
+  {
+   "i": 3,
+   "beat": "B1",
+   "text": "yang satu sudah suam.",
+   "start": 4.99,
+   "end": 6.4,
+   "startFrame": 150,
+   "endFrame": 192,
+   "pause_anchored": true
+  },
+  {
+   "i": 4,
+   "beat": "B1",
+   "text": "Kenapa?",
+   "start": 6.73,
+   "end": 7.22,
+   "startFrame": 202,
+   "endFrame": 217,
+   "pause_anchored": true
+  },
+  {
+   "i": 5,
+   "beat": "B2",
+   "text": "Di seberang jalan,",
+   "start": 7.6,
+   "end": 8.76,
+   "startFrame": 228,
+   "endFrame": 263,
+   "pause_anchored": true
+  },
+  {
+   "i": 6,
+   "beat": "B2",
+   "text": "Koh Hendra punya kedai bakso mewah.",
+   "start": 8.76,
+   "end": 11.0,
+   "startFrame": 263,
+   "endFrame": 330,
+   "pause_anchored": false
+  },
+  {
+   "i": 7,
+   "beat": "B2",
+   "text": "Mangkuk porselen,",
+   "start": 11.38,
+   "end": 12.67,
+   "startFrame": 341,
+   "endFrame": 380,
+   "pause_anchored": true
+  },
+  {
+   "i": 8,
+   "beat": "B2",
+   "text": "kuah premium,",
+   "start": 12.67,
+   "end": 13.61,
+   "startFrame": 380,
+   "endFrame": 408,
+   "pause_anchored": false
+  },
+  {
+   "i": 9,
+   "beat": "B2",
+   "text": "harga selangit.",
+   "start": 13.61,
+   "end": 14.72,
+   "startFrame": 408,
+   "endFrame": 442,
+   "pause_anchored": false
+  },
+  {
+   "i": 10,
+   "beat": "B2",
+   "text": "Dia yakin baksonya paling juara.",
+   "start": 15.16,
+   "end": 17.08,
+   "startFrame": 455,
+   "endFrame": 513,
+   "pause_anchored": true
+  },
+  {
+   "i": 11,
+   "beat": "B2",
+   "text": "Sementara Mang Ujang cuma punya gerobak dan mangkuk biasa.",
+   "start": 17.47,
+   "end": 20.39,
+   "startFrame": 524,
+   "endFrame": 612,
+   "pause_anchored": true
+  },
+  {
+   "i": 12,
+   "beat": "B2",
+   "text": "Pelanggan sempat ragu.",
+   "start": 20.77,
+   "end": 21.77,
+   "startFrame": 623,
+   "endFrame": 653,
+   "pause_anchored": true
+  },
+  {
+   "i": 13,
+   "beat": "B2",
+   "text": "Katanya,",
+   "start": 22.05,
+   "end": 22.59,
+   "startFrame": 662,
+   "endFrame": 678,
+   "pause_anchored": true
+  },
+  {
+   "i": 14,
+   "beat": "B2",
+   "text": "\"Ah,",
+   "start": 22.93,
+   "end": 23.08,
+   "startFrame": 688,
+   "endFrame": 692,
+   "pause_anchored": true
+  },
+  {
+   "i": 15,
+   "beat": "B2",
+   "text": "kuahnya pasti cepat dingin.\"",
+   "start": 23.08,
+   "end": 24.87,
+   "startFrame": 692,
+   "endFrame": 746,
+   "pause_anchored": false
+  },
+  {
+   "i": 16,
+   "beat": "B3",
+   "text": "Tapi lihat caranya.",
+   "start": 25.24,
+   "end": 26.1,
+   "startFrame": 757,
+   "endFrame": 783,
+   "pause_anchored": true
+  },
+  {
+   "i": 17,
+   "beat": "B3",
+   "text": "Pertama,",
+   "start": 26.45,
+   "end": 26.89,
+   "startFrame": 793,
+   "endFrame": 807,
+   "pause_anchored": true
+  },
+  {
+   "i": 18,
+   "beat": "B3",
+   "text": "Mang Ujang membilas mangkuk dengan air panas,",
+   "start": 26.89,
+   "end": 29.32,
+   "startFrame": 807,
+   "endFrame": 880,
+   "pause_anchored": false
+  },
+  {
+   "i": 19,
+   "beat": "B3",
+   "text": "supaya mangkuk tidak menyerap panas kuah.",
+   "start": 29.32,
+   "end": 31.56,
+   "startFrame": 880,
+   "endFrame": 947,
+   "pause_anchored": false
+  },
+  {
+   "i": 20,
+   "beat": "B3",
+   "text": "Kedua,",
+   "start": 31.87,
+   "end": 32.28,
+   "startFrame": 956,
+   "endFrame": 968,
+   "pause_anchored": true
+  },
+  {
+   "i": 21,
+   "beat": "B3",
+   "text": "bakso dan mi disusun lebih dulu.",
+   "start": 32.28,
+   "end": 34.41,
+   "startFrame": 968,
+   "endFrame": 1032,
+   "pause_anchored": false
+  },
+  {
+   "i": 22,
+   "beat": "B3",
+   "text": "Ketiga,",
+   "start": 34.75,
+   "end": 35.18,
+   "startFrame": 1043,
+   "endFrame": 1056,
+   "pause_anchored": true
+  },
+  {
+   "i": 23,
+   "beat": "B3",
+   "text": "kuah mendidih dituang paling akhir,",
+   "start": 35.18,
+   "end": 37.35,
+   "startFrame": 1056,
+   "endFrame": 1121,
+   "pause_anchored": false
+  },
+  {
+   "i": 24,
+   "beat": "B3",
+   "text": "langsung dari panci,",
+   "start": 37.56,
+   "end": 38.61,
+   "startFrame": 1127,
+   "endFrame": 1158,
+   "pause_anchored": true
+  },
+  {
+   "i": 25,
+   "beat": "B3",
+   "text": "karena kuah yang menunggu di mangkuk akan cepat kehilangan panas.",
+   "start": 38.84,
+   "end": 42.03,
+   "startFrame": 1165,
+   "endFrame": 1261,
+   "pause_anchored": true
+  },
+  {
+   "i": 26,
+   "beat": "B3",
+   "text": "Terakhir,",
+   "start": 42.36,
+   "end": 42.88,
+   "startFrame": 1271,
+   "endFrame": 1286,
+   "pause_anchored": true
+  },
+  {
+   "i": 27,
+   "beat": "B3",
+   "text": "mangkuk ditutup piring kecil.",
+   "start": 42.88,
+   "end": 44.48,
+   "startFrame": 1286,
+   "endFrame": 1335,
+   "pause_anchored": false
+  },
+  {
+   "i": 28,
+   "beat": "B3",
+   "text": "Piring itu bekerja seperti tutup panci mini.",
+   "start": 44.76,
+   "end": 47.06,
+   "startFrame": 1343,
+   "endFrame": 1412,
+   "pause_anchored": true
+  },
+  {
+   "i": 29,
+   "beat": "B3",
+   "text": "Panasnya terkunci,",
+   "start": 47.32,
+   "end": 48.49,
+   "startFrame": 1420,
+   "endFrame": 1455,
+   "pause_anchored": true
+  },
+  {
+   "i": 30,
+   "beat": "B3",
+   "text": "uapnya tidak kabur ke udara.",
+   "start": 48.49,
+   "end": 50.16,
+   "startFrame": 1455,
+   "endFrame": 1505,
+   "pause_anchored": false
+  },
+  {
+   "i": 31,
+   "beat": "B4",
+   "text": "Lima belas menit berlalu.",
+   "start": 50.59,
+   "end": 51.73,
+   "startFrame": 1518,
+   "endFrame": 1552,
+   "pause_anchored": true
+  },
+  {
+   "i": 32,
+   "beat": "B4",
+   "text": "Koh Hendra mencicipi mangkuknya sendiri.",
+   "start": 52.01,
+   "end": 53.8,
+   "startFrame": 1560,
+   "endFrame": 1614,
+   "pause_anchored": true
+  },
+  {
+   "i": 33,
+   "beat": "B4",
+   "text": "Suam!",
+   "start": 54.02,
+   "end": 54.76,
+   "startFrame": 1621,
+   "endFrame": 1643,
+   "pause_anchored": true
+  },
+  {
+   "i": 34,
+   "beat": "B4",
+   "text": "Lalu ia mencoba mangkuk Mang Ujang.",
+   "start": 55.03,
+   "end": 56.78,
+   "startFrame": 1651,
+   "endFrame": 1703,
+   "pause_anchored": true
+  },
+  {
+   "i": 35,
+   "beat": "B4",
+   "text": "Masih mengepul!",
+   "start": 57.05,
+   "end": 58.11,
+   "startFrame": 1711,
+   "endFrame": 1743,
+   "pause_anchored": true
+  },
+  {
+   "i": 36,
+   "beat": "B4",
+   "text": "Koh Hendra melongo,",
+   "start": 58.36,
+   "end": 59.52,
+   "startFrame": 1751,
+   "endFrame": 1785,
+   "pause_anchored": true
+  },
+  {
+   "i": 37,
+   "beat": "B4",
+   "text": "pelanggan bersorak,",
+   "start": 59.52,
+   "end": 60.75,
+   "startFrame": 1785,
+   "endFrame": 1822,
+   "pause_anchored": false
+  },
+  {
+   "i": 38,
+   "beat": "B4",
+   "text": "dan satu per satu pindah antre ke gerobak.",
+   "start": 60.75,
+   "end": 63.21,
+   "startFrame": 1822,
+   "endFrame": 1896,
+   "pause_anchored": false
+  },
+  {
+   "i": 39,
+   "beat": "B5",
+   "text": "Jadi,",
+   "start": 63.53,
+   "end": 63.81,
+   "startFrame": 1906,
+   "endFrame": 1914,
+   "pause_anchored": true
+  },
+  {
+   "i": 40,
+   "beat": "B5",
+   "text": "rahasianya bukan di harga mangkuk,",
+   "start": 63.81,
+   "end": 65.81,
+   "startFrame": 1914,
+   "endFrame": 1974,
+   "pause_anchored": false
+  },
+  {
+   "i": 41,
+   "beat": "B5",
+   "text": "tapi di cara menyajikannya.",
+   "start": 66.1,
+   "end": 67.65,
+   "startFrame": 1983,
+   "endFrame": 2030,
+   "pause_anchored": true
+  },
+  {
+   "i": 42,
+   "beat": "B5",
+   "text": "Mulai dari air panas,",
+   "start": 67.94,
+   "end": 69.16,
+   "startFrame": 2038,
+   "endFrame": 2075,
+   "pause_anchored": true
+  },
+  {
+   "i": 43,
+   "beat": "B5",
+   "text": "urutan yang tepat,",
+   "start": 69.16,
+   "end": 70.24,
+   "startFrame": 2075,
+   "endFrame": 2107,
+   "pause_anchored": false
+  },
+  {
+   "i": 44,
+   "beat": "B5",
+   "text": "dan satu piring kecil.",
+   "start": 70.24,
+   "end": 71.54,
+   "startFrame": 2107,
+   "endFrame": 2146,
+   "pause_anchored": false
+  },
+  {
+   "i": 45,
+   "beat": "B5",
+   "text": "Hal sederhana yang dilakukan rapi bisa mengalahkan peralatan mahal.",
+   "start": 71.79,
+   "end": 75.21,
+   "startFrame": 2154,
+   "endFrame": 2256,
+   "pause_anchored": true
+  },
+  {
+   "i": 46,
+   "beat": "B5",
+   "text": "Dan Koh Hendra?",
+   "start": 75.51,
+   "end": 76.32,
+   "startFrame": 2265,
+   "endFrame": 2290,
+   "pause_anchored": true
+  },
+  {
+   "i": 47,
+   "beat": "B5",
+   "text": "Besok paginya,",
+   "start": 76.6,
+   "end": 77.37,
+   "startFrame": 2298,
+   "endFrame": 2321,
+   "pause_anchored": true
+  },
+  {
+   "i": 48,
+   "beat": "B5",
+   "text": "mangkuk di kedainya ikut ditutup piring kecil.",
+   "start": 77.37,
+   "end": 79.87,
+   "startFrame": 2321,
+   "endFrame": 2396,
+   "pause_anchored": false
+  },
+  {
+   "i": 49,
+   "beat": "B5",
+   "text": "Coba di rumah,",
+   "start": 80.15,
+   "end": 80.8,
+   "startFrame": 2404,
+   "endFrame": 2424,
+   "pause_anchored": true
+  },
+  {
+   "i": 50,
+   "beat": "B5",
+   "text": "ya.",
+   "start": 80.8,
+   "end": 80.92,
+   "startFrame": 2424,
+   "endFrame": 2428,
+   "pause_anchored": false
+  },
+  {
+   "i": 51,
+   "beat": "B5",
+   "text": "Bakso hangat itu bukan soal beruntung.",
+   "start": 81.15,
+   "end": 83.31,
+   "startFrame": 2435,
+   "endFrame": 2499,
+   "pause_anchored": true
+  }
+ ]
+}
